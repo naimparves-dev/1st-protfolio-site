@@ -1,0 +1,326 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* common button */
+.button-parent {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    /* padding: 0px; */
+
+}
+
+.button {
+    background-color: #FD6E0A;
+    padding: 15px 8px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: ;
+}
+
+.outline-button {
+    background-color: white;
+    padding: 15px 8px;
+    border-radius: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #FD6E0A;
+    border: none;
+    cursor: pointer;
+    border: 1px solid #FD6E0A;
+}
+
+nav {
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    /* margin-top: 15px; */
+    padding: 30px 0;
+
+}
+
+.logo {
+    font-width: bold;
+    font-size: 35px;
+}
+
+.logo-r {
+    color: #FD6E0A;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+
+ul li a {
+    text-decoration: none;
+}
+
+.b-color {
+    background-color: #FFF8F3;
+}
+
+.container {
+    /* align-items: center; */
+    margin: auto;
+    max-width: 1200px;
+}
+
+.hero-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    background-color: #FFF8F3;
+}
+
+
+.hero-content {
+    max-width: 585px;
+}
+
+.hero-content h1 {
+    font-weight: bold;
+    font-size: 85px;
+}
+
+.hero-content-p-1 {
+    font-weight: 600;
+    font-size: 30px;
+    padding: 10px;
+}
+
+.about-parent {
+    background-color: #FFF8F3;
+    margin: 70px auto;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 350px;
+    padding: 100px 20px;
+
+}
+
+.about-parent>p {
+    /* max-width: 820px; */
+    margin: 50px auto;
+    line-height: 30px;
+    font-size: 18px;
+}
+
+.about-box-parent {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    /* padding-left: 30px;
+    padding-right: 30px; */
+}
+
+.about-box {
+    background-color: #d49e77;
+    border-radius: 10px;
+    flex: 1;
+    height: 100px;
+    text-align: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+/* What i do section */
+
+.what-i-do-parent {
+    margin: 80px auto;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 600px;
+}
+
+.what-i-do-content {
+    margin-top: 80px;
+    padding: 30px;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.what-i-do-card-container {
+    /* margin: 30px 50px; */
+    display: flex;
+    gap: 20px;
+    text-align: left;
+    line-height: 30px;
+}
+
+.what-i-do-card {
+    margin-top: 80px;
+    background-color: #FFF8F3;
+    border-radius: 10px;
+    margin: 40px 30px;
+    padding: 10px 20px;
+    width: 300px;
+
+
+}
+
+.what-i-do-card p {
+    color: #757575;
+}
+
+/* Summury section */
+.summury-section-parent {
+    margin: 100px auto;
+}
+
+.summury-section-parent h2 {
+    text-align: center;
+    margin: 20px;
+    font-size: 35px;
+
+}
+
+.btn {
+    justify-content: center;
+    margin-left: 500px;
+    margin-top: 30px;
+}
+
+.summury-section-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.colum-item {
+    padding: 30px 0;
+    line-height: ;
+    border-bottom: 1px solid #D1D1D1;
+}
+
+
+.my-amaging-gelary-parent {
+    text-align: center;
+    margin: 20px auto;
+    margin-bottom: 45px !important;
+}
+.my-amaging-gelary-parent h2{
+    font-size: 35px;
+}
+
+.gelery{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 30px;
+    grid-auto-rows: 250px;
+    grid-template-areas: 
+        "one two three"
+        "four two six"
+        "four five six"
+        
+    ;
+    gap: 15px;
+    
+}
+
+/* .gelery{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 150px);
+    gap: 15px;
+
+    grid-template-areas:
+        "one two three"
+        "four two six"
+        "four five six"
+        "four five six";
+} */
+
+.gelery img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.box-1{
+    grid-area: one;
+}
+
+.box-2{
+    grid-area: two;
+
+}
+.box-3{
+    grid-area: three;
+}
+.box-4{
+    grid-area: four;
+}
+.box-5{
+    grid-area: five;
+}
+.box-6{
+    grid-area: six;
+}
+
+
+/* Footer */
+footer{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 100px !important;
+    gap: 50px;
+    background-color: #FFF8F3;
+}
+
+footer form input, textarea{
+    border: none;
+    display: block;
+    border-radius: 10px;
+    padding: 8px 15px;
+    width: 461px;
+}
+.footer-left{
+    align-items: center;
+    justify-content: center !important;
+    padding: 10px 80px;
+    text-align: left;
+
+}
+
+.footer-right{
+    text-align: center;
+    padding: 20px;
+    /* line-height: 10px; */
+
+}
+.footer-right h2{
+    font-size: 35px;
+    margin: 10px;
+    padding: 5px;
+}
+.footer-left h2{
+    font-size: 35px;
+    margin: 10px;
+    padding: 15px;
+    padding-top: -100px;
+}
+
+.footer fro
+/* Footer */
